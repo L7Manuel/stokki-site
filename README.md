@@ -4,10 +4,10 @@
 
 Es una aplicación de inventario, caja y fiado pensada para bodegas, abastos, farmacias, ferreterías y distribuidores pequeños. Funciona en tu celular Android o tu computadora Windows **sin conexión a internet**, sin usuario, sin contraseña y sin nube.
 
-👉 **Sitio web:** https://l7manuel.github.io/cuadrito-site/  
+👉 **Sitio web:** https://l7manuel.github.io/stokki-site/  
 👉 **Hablar por WhatsApp:** https://wa.me/584241120138
 
-> Nota: el repositorio de GitHub todavía se llama `cuadrito-site`; si se renombra, cambia la URL del sitio. La carpeta local ya se llama `Stokki-site`.
+> El repositorio del sitio es [L7Manuel/stokki-site](https://github.com/L7Manuel/stokki-site); antes se llamó `cuadrito-site`. La carpeta local también es `Stokki-site`.
 
 ---
 
