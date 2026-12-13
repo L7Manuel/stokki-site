@@ -1,11 +1,13 @@
-# Cuadrito — Inventario y caja para tu bodega, sin internet
+# Stokki — Inventario, caja y fiado para tu bodega, sin internet
 
-**Cuadrito** responde a una sola pregunta: **¿qué tengo, qué me falta y cuánto vale mi mercancía?**
+**Stokki** responde a una sola pregunta: **¿qué tengo, qué me falta y cuánto vale mi mercancía?**
 
-Es una aplicación de inventario y caja pensada para bodegas, abastos, farmacias, ferreterías y distribuidores pequeños. Funciona en tu celular Android o tu computadora Windows **sin conexión a internet**, sin usuario, sin contraseña y sin nube.
+Es una aplicación de inventario, caja y fiado pensada para bodegas, abastos, farmacias, ferreterías y distribuidores pequeños. Funciona en tu celular Android o tu computadora Windows **sin conexión a internet**, sin usuario, sin contraseña y sin nube.
 
 👉 **Sitio web:** https://l7manuel.github.io/cuadrito-site/  
 👉 **Hablar por WhatsApp:** https://wa.me/584241120138
+
+> Nota: el repositorio de GitHub todavía se llama `cuadrito-site`; si se renombra, cambia la URL del sitio. La carpeta local ya se llama `Stokki-site`.
 
 ---
 
@@ -18,12 +20,17 @@ Es una aplicación de inventario y caja pensada para bodegas, abastos, farmacias
 
 ---
 
-## Qué puedes hacer con Cuadrito
+## Qué puedes hacer con Stokki
 
 - **Cargar tus productos** a mano o desde Excel.
 - **Registrar ventas**: el stock baja automáticamente, sin editar existencias a mano.
+- **Cobrar con varios métodos**: efectivo en bolívares o dólares, Pago Móvil, punto, transferencia, USDT o Zelle.
+- **Aplicar descuentos** al total de una venta.
+- **Llevar el fiado**: deudas por cliente, abonos y saldo por moneda, sin cuaderno.
+- **Enviar el recibo por WhatsApp**.
 - **Ver tu caja** y el valor de tu inventario en centavos exactos.
 - **Manejar kg y litros** con cantidades en milésimas, sin decimales perdidos.
+- **Cerrar el día** con un cierre histórico por método de pago.
 - **Exportar un respaldo** que tú guardas donde quieras.
 
 ---
@@ -36,6 +43,7 @@ Es una aplicación de inventario y caja pensada para bodegas, abastos, farmacias
 | **Tus datos se quedan contigo** | No hay servidor, ni cuenta, ni copia externa de tu inventario. |
 | **Números confiables** | El dinero se maneja en centavos y las cantidades en milésimas. |
 | **Código SAP real** | Hasta 18 caracteres, con ceros a la izquierda significativos. |
+| **Fiado ordenado** | Sabes quién te debe y cuánto, con abonos registrados. |
 | **Rápido de empezar** | Instalación asistida y capacitación de 30 minutos por WhatsApp. |
 | **Sin mensualidades** | Pagas una vez y no dependes de una suscripción para trabajar. |
 
@@ -70,7 +78,7 @@ Incluye:
 
 - Instalación asistida por WhatsApp.
 - Carga inicial de hasta 500 productos.
-- Capacitación de 30 minutos: alta de productos, venta y cierre de caja.
+- Capacitación de 30 minutos: alta de productos, venta, fiado y cierre de caja.
 - Actualizaciones menores durante 12 meses.
 - Soporte por WhatsApp con respuesta máxima de 24 horas hábiles.
 - Respaldos manuales: tú guardas el archivo.

@@ -3,17 +3,21 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Cuadrito — Inventario y caja sin internet</title>
-  <meta name="description" content="Inventario y caja para bodegas, abastos, farmacias y ferreterías. Funciona sin internet; los datos se quedan en tu dispositivo.">
+  <title>Stokki — Inventario, caja y fiado sin internet</title>
+  <meta name="description" content="Inventario, caja y fiado para bodegas, abastos, farmacias y ferreterías. Funciona sin internet; los datos se quedan en tu dispositivo.">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <style>
     :root {
-      --bg: #f7f5ef;
-      --ink: #1e2a24;
-      --muted: #5b6b62;
-      --accent: #1f7a53;
-      --accent-dark: #145c3e;
+      --bg: #fbf8f1;
+      --ink: #102a2b;
+      --muted: #5c7475;
+      --accent: #12305a;
+      --accent-dark: #0d2547;
+      --accent-soft: #eef3fa;
+      --gold: #c9a227;
+      --coral: #e07a5f;
       --card: #ffffff;
-      --line: #dce4dd;
+      --line: #e6e0d2;
     }
     * { box-sizing: border-box; }
     body {
@@ -24,16 +28,17 @@
       line-height: 1.55;
     }
     header {
-      padding: 20px 24px;
+      padding: 16px 24px;
       display: flex;
       align-items: center;
       justify-content: space-between;
+      gap: 16px;
       border-bottom: 1px solid var(--line);
-      background: rgba(255,255,255,.7);
+      background: rgba(255,255,255,.75);
     }
-    .brand { font-weight: 800; font-size: 1.25rem; letter-spacing: -.02em; }
-    .brand span { color: var(--accent); }
-    a { color: var(--accent-dark); }
+    .brand { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 1.25rem; letter-spacing: -.02em; }
+    .brand svg { display: block; }
+    a { color: var(--accent); }
     .container { max-width: 960px; margin: 0 auto; padding: 0 24px; }
     .hero { padding: 72px 0 40px; }
     h1 { font-size: clamp(2rem, 5vw, 3.4rem); line-height: 1.1; margin: 0 0 18px; letter-spacing: -.03em; }
@@ -43,7 +48,7 @@
       margin: 28px 0;
       padding: 18px 22px;
       border-left: 4px solid var(--accent);
-      background: #eef4ee;
+      background: var(--accent-soft);
       font-weight: 650;
       border-radius: 0 10px 10px 0;
     }
@@ -57,12 +62,12 @@
       font-weight: 700;
     }
     .btn:hover { background: var(--accent-dark); }
-    .btn.secondary { background: transparent; color: var(--accent-dark); border: 1px solid var(--accent); }
+    .btn.secondary { background: transparent; color: var(--accent); border: 1px solid var(--accent); }
     .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 18px; margin-top: 24px; }
     .card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 22px; }
     .card h3 { margin: 0 0 8px; font-size: 1.1rem; }
     .card p { margin: 0; color: var(--muted); }
-    .price { font-size: 2rem; font-weight: 800; color: var(--accent-dark); }
+    .price { font-size: 2rem; font-weight: 800; color: var(--accent); }
     ul { padding-left: 20px; }
     .note { color: var(--muted); font-size: .95rem; }
     footer { margin-top: 72px; padding: 28px 24px 40px; border-top: 1px solid var(--line); color: var(--muted); font-size: .92rem; }
@@ -71,14 +76,28 @@
 </head>
 <body>
   <header>
-    <div class="brand">Cu<span>adrito</span></div>
+    <div class="brand">
+      <svg width="30" height="30" viewBox="0 0 1024 1024" aria-hidden="true">
+        <rect width="1024" height="1024" rx="220" fill="#12305a"/>
+        <g transform="translate(191 190) scale(26)" fill="none" stroke="#e6b63c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M2.97 12.92A2 2 0 0 0 2 14.63v3.24a2 2 0 0 0 .97 1.71l3 1.8a2 2 0 0 0 2.06 0L12 19v-5.5l-5-3-4.03 2.42Z"/>
+          <path d="m7 16.5-4.74-2.85"/><path d="m7 16.5 5-3"/><path d="M7 16.5v5.17"/>
+          <path d="M12 13.5V19l3.97 2.38a2 2 0 0 0 2.06 0l3-1.8a2 2 0 0 0 .97-1.71v-3.24a2 2 0 0 0-.97-1.71L17 10.5l-5 3Z"/>
+          <path d="m17 16.5-5-3"/><path d="m17 16.5 4.74-2.85"/><path d="M17 16.5v5.17"/>
+          <path d="M7.97 4.42A2 2 0 0 0 7 6.13v4.37l5 3 5-3V6.13a2 2 0 0 0-.97-1.71l-3-1.8a2 2 0 0 0-2.06 0l-3 1.8Z"/>
+          <path d="M12 8 7.26 5.15"/><path d="m12 8 4.74-2.85"/><path d="M12 13.5V8"/>
+        </g>
+        <circle cx="820" cy="230" r="48" fill="#e07a5f"/>
+      </svg>
+      Stokki
+    </div>
     <a class="btn" href="https://wa.me/584241120138" aria-label="Escribir por WhatsApp">Hablar por WhatsApp</a>
   </header>
 
   <main class="container">
     <section class="hero">
-      <h1>Inventario y caja para tu bodega, sin internet y sin complicaciones.</h1>
-      <p class="lead">Cuadrito responde a una sola pregunta: <strong>¿qué tengo, qué me falta y cuánto vale mi mercancía?</strong></p>
+      <h1>Inventario, caja y fiado para tu bodega, sin internet y sin complicaciones.</h1>
+      <p class="lead">Stokki responde a una sola pregunta: <strong>¿qué tengo, qué me falta y cuánto vale mi mercancía?</strong></p>
       <div class="question">Los datos se quedan en tu celular o computadora. No hay login, nube ni sincronización.</div>
       <p>
         <a class="btn" href="https://wa.me/584241120138">Pedir prueba gratis de 30 días</a>
@@ -91,7 +110,7 @@
       <div class="grid">
         <div class="card">
           <h3>Bodegas y abastos</h3>
-          <p>Controla existencias, ventas y caja sin depender de la conexión.</p>
+          <p>Controla existencias, ventas, fiado y caja sin depender de la conexión.</p>
         </div>
         <div class="card">
           <h3>Farmacias y ferreterías</h3>
@@ -122,8 +141,26 @@
       </div>
     </section>
 
+    <section>
+      <h2>Fiado sin cuaderno</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Deudas por cliente</h3>
+          <p>A quién le fiaste y cuánto debe, con saldos en bolívares y dólares por separado.</p>
+        </div>
+        <div class="card">
+          <h3>Abonos</h3>
+          <p>Registra pagos parciales: el saldo se calcula solo y el abono entra a tu caja.</p>
+        </div>
+        <div class="card">
+          <h3>Recibo por WhatsApp</h3>
+          <p>Comparte el comprobante de la venta por el mismo chat que usa tu cliente.</p>
+        </div>
+      </div>
+    </section>
+
     <section id="precio">
-      <h2>Cuadrito Básico</h2>
+      <h2>Stokki Básico</h2>
       <div class="card">
         <div class="price">USD 25</div>
         <p class="note">Pago único por tienda y dispositivo.</p>
@@ -159,8 +196,8 @@
   <footer>
     <div class="container">
       <div>
-        <strong>Cuadrito</strong> — inventario y caja local-first.<br>
-        Nombre de trabajo; marca y dominio en validación.
+        <strong>Stokki</strong> — inventario, caja y fiado local-first.<br>
+        Hecho en Venezuela.
       </div>
       <div>
         <a href="privacidad.html">Privacidad</a> ·
